@@ -87,6 +87,10 @@ No resources.
 | <a name="output_uploaded_name"></a> [uploaded\_name](#output\_uploaded\_name) | Name of the uploaded certificate. |
 <!-- END_TF_DOCS -->
 
+## Maintainers
+
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## License
 
 Mozilla Public License 2.0
